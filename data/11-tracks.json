@@ -1,0 +1,190 @@
+{
+  "tracks": [
+    {
+      "id": "sample-01",
+      "title": "عيّنة ١ — استبدل هذا الملف",
+      "artist": "ملف تجريبي",
+      "cover": "assets/covers/sample-01.svg",
+      "audio": "media/sample-01.mp3"
+    },
+    {
+      "id": "sample-02",
+      "title": "عيّنة ٢ — استبدل هذا الملف",
+      "artist": "ملف تجريبي",
+      "cover": "",
+      "audio": "media/sample-02.mp3"
+    }
+  ],
+  "links": [
+    {
+      "id": "take-me-to-church",
+      "title": "Take Me to Church",
+      "artist": "Hozier"
+    },
+    {
+      "id": "love-yourself",
+      "title": "Love Yourself",
+      "artist": "Justin Bieber"
+    },
+    {
+      "id": "drivers-license",
+      "title": "Drivers License",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "id": "dancing-on-my-own",
+      "title": "Dancing on My Own",
+      "artist": "Calum Scott"
+    },
+    {
+      "id": "play-date",
+      "title": "Play Date",
+      "artist": "Melanie Martinez"
+    },
+    {
+      "id": "someone-to-you",
+      "title": "Someone to You",
+      "artist": "Banners"
+    },
+    {
+      "id": "skyfall",
+      "title": "Skyfall",
+      "artist": "Adele"
+    },
+    {
+      "id": "i-see-you",
+      "title": "I See You",
+      "artist": "Mika"
+    },
+    {
+      "id": "girls-like-you",
+      "title": "Girls Like You",
+      "artist": "Maroon 5"
+    },
+    {
+      "id": "home",
+      "title": "Home",
+      "artist": "Dotan"
+    },
+    {
+      "id": "faded",
+      "title": "Faded",
+      "artist": "Alan Walker"
+    },
+    {
+      "id": "viva-la-vida",
+      "title": "Viva la Vida",
+      "artist": "Coldplay"
+    },
+    {
+      "id": "are-you-bored-yet",
+      "title": "Are You Bored Yet?",
+      "artist": "Wallows"
+    },
+    {
+      "id": "as-the-world-caves-in",
+      "title": "As the World Caves In",
+      "artist": "Sarah Cothran"
+    },
+    {
+      "id": "cinnamon-girl",
+      "title": "Cinnamon Girl",
+      "artist": "Lana Del Rey"
+    },
+    {
+      "id": "heal",
+      "title": "Heal",
+      "artist": "Tom Odell"
+    },
+    {
+      "id": "snowman",
+      "title": "Snowman",
+      "artist": "Sia"
+    },
+    {
+      "id": "firestone",
+      "title": "Firestone",
+      "artist": "Kygo"
+    },
+    {
+      "id": "when-i-was-your-man",
+      "title": "When I Was Your Man",
+      "artist": "Bruno Mars"
+    },
+    {
+      "id": "ophelia",
+      "title": "Ophelia",
+      "artist": "The Lumineers"
+    },
+    {
+      "id": "july",
+      "title": "July",
+      "artist": "Noah Cyrus"
+    },
+    {
+      "id": "satellite",
+      "title": "Satellite",
+      "artist": "Harry Styles"
+    },
+    {
+      "id": "slipping-through-my-fingers",
+      "title": "Slipping Through My Fingers",
+      "artist": "ABBA"
+    },
+    {
+      "id": "black-out-days",
+      "title": "Black Out Days",
+      "artist": "Phantogram"
+    },
+    {
+      "id": "car-s-outside",
+      "title": "Car's Outside",
+      "artist": "James Arthur"
+    },
+    {
+      "id": "titanium",
+      "title": "Titanium",
+      "artist": "Sia"
+    },
+    {
+      "id": "impossible",
+      "title": "Impossible",
+      "artist": "James Arthur"
+    },
+    {
+      "id": "set-fire-to-the-rain",
+      "title": "Set Fire to the Rain",
+      "artist": "Adele"
+    },
+    {
+      "id": "heather",
+      "title": "Heather",
+      "artist": "Conan Gray"
+    },
+    {
+      "id": "mind-over-matter",
+      "title": "Mind Over Matter",
+      "artist": "Young the Giant"
+    },
+    {
+      "id": "watch",
+      "title": "Watch",
+      "artist": "Billie Eilish"
+    },
+    {
+      "id": "are-you-with-me",
+      "title": "Are You With Me",
+      "artist": "Nilu"
+    },
+    {
+      "id": "the-grudge",
+      "title": "The Grudge",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "id": "messier",
+      "title": "Messier",
+      "artist": "Tate McRae"
+    }
+  ]
+}
