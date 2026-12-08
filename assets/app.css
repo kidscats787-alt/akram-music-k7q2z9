@@ -442,3 +442,24 @@ body::after{
   position:absolute;bottom:3px;inset-inline-end:6px;
   font-size:8.5px;line-height:1;color:var(--copper-2);
 }
+
+/* ---------- استيراد ---------- */
+.modal-card.wide{max-width:min(560px,94vw);text-align:right}
+.import-list{
+  list-style:none;margin:0 0 14px;padding:2px;display:grid;gap:10px;
+  max-height:50vh;overflow:auto;
+}
+.import-row{
+  background:var(--panel-2);border:1px solid var(--line);border-radius:14px;padding:10px 12px;
+}
+.import-fields{display:grid;gap:2px}
+.import-row input{
+  width:100%;height:auto;border:0;border-radius:0;background:transparent;
+  color:var(--ink);font:inherit;font-size:14px;padding:5px 0;text-align:right;
+  border-bottom:1px solid var(--line);
+}
+.import-row input:focus{outline:none;border-bottom-color:var(--copper)}
+.import-row .import-title{font-weight:600;font-size:15px}
+.import-row .import-artist{font-size:13px;color:var(--ink-2)}
+.import-sub{margin:4px 0 0;font-size:11.5px;color:var(--muted)}
+.pick-empty{padding:14px;font-size:13px;color:var(--muted)}

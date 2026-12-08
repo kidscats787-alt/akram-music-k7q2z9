@@ -1,275 +1,207 @@
 {
-  "tracks": [
+  "videos": [
     {
       "id": "take-me-to-church",
       "title": "Take Me to Church",
       "artist": "Hozier",
-      "cover": "",
-      "audio": "",
       "video": "PVjiKRfKpPI"
     },
     {
       "id": "love-yourself",
       "title": "Love Yourself",
       "artist": "Justin Bieber",
-      "cover": "",
-      "audio": "",
       "video": "oyEuk8j8imI"
     },
     {
       "id": "drivers-license",
       "title": "Drivers License",
       "artist": "Olivia Rodrigo",
-      "cover": "",
-      "audio": "",
       "video": "ZmDBbnmKpqQ"
     },
     {
       "id": "dancing-on-my-own",
       "title": "Dancing on My Own",
       "artist": "Calum Scott",
-      "cover": "",
-      "audio": "",
       "video": "q31tGyBJhRY"
     },
     {
       "id": "play-date",
       "title": "Play Date",
       "artist": "Melanie Martinez",
-      "cover": "",
-      "audio": "",
       "video": "Nxs_mpWt2BA"
     },
     {
       "id": "someone-to-you",
       "title": "Someone to You",
       "artist": "Banners",
-      "cover": "",
-      "audio": "",
       "video": "XeLaiL9tk68"
     },
     {
       "id": "skyfall",
       "title": "Skyfall",
       "artist": "Adele",
-      "cover": "",
-      "audio": "",
       "video": "DeumyOzKqgI"
     },
     {
       "id": "i-see-you",
       "title": "I See You",
       "artist": "Mika",
-      "cover": "",
-      "audio": "",
       "video": "J4JWrssLjcs"
     },
     {
       "id": "girls-like-you",
       "title": "Girls Like You",
       "artist": "Maroon 5",
-      "cover": "",
-      "audio": "",
       "video": "aJOTlE1K90k"
     },
     {
       "id": "home",
       "title": "Home",
       "artist": "Dotan",
-      "cover": "",
-      "audio": "",
       "video": "FZEuqzW16Nw"
     },
     {
       "id": "faded",
       "title": "Faded",
       "artist": "Alan Walker",
-      "cover": "",
-      "audio": "",
       "video": "60ItHLz5WEA"
     },
     {
       "id": "viva-la-vida",
       "title": "Viva la Vida",
       "artist": "Coldplay",
-      "cover": "",
-      "audio": "",
       "video": "dvgZkm1xWPE"
     },
     {
       "id": "are-you-bored-yet",
       "title": "Are You Bored Yet?",
       "artist": "Wallows",
-      "cover": "",
-      "audio": "",
       "video": "wIgmyE5Juzw"
     },
     {
       "id": "as-the-world-caves-in",
       "title": "As the World Caves In",
       "artist": "Sarah Cothran",
-      "cover": "",
-      "audio": "",
       "video": "SqDjQPoJxiw"
     },
     {
       "id": "cinnamon-girl",
       "title": "Cinnamon Girl",
       "artist": "Lana Del Rey",
-      "cover": "",
-      "audio": "",
       "video": "DCYmJDO2_IE"
     },
     {
       "id": "heal",
       "title": "Heal",
       "artist": "Tom Odell",
-      "cover": "",
-      "audio": "",
       "video": "prsRiVTKqYg"
     },
     {
       "id": "snowman",
       "title": "Snowman",
       "artist": "Sia",
-      "cover": "",
-      "audio": "",
       "video": "gset79KMmt0"
     },
     {
       "id": "firestone",
       "title": "Firestone",
       "artist": "Kygo",
-      "cover": "",
-      "audio": "",
       "video": "f8kJa6JYK9Q"
     },
     {
       "id": "when-i-was-your-man",
       "title": "When I Was Your Man",
       "artist": "Bruno Mars",
-      "cover": "",
-      "audio": "",
       "video": "ekzHIouo8Q4"
     },
     {
       "id": "ophelia",
       "title": "Ophelia",
       "artist": "The Lumineers",
-      "cover": "",
-      "audio": "",
       "video": "pTOC_q0NLTk"
     },
     {
       "id": "july",
       "title": "July",
       "artist": "Noah Cyrus",
-      "cover": "",
-      "audio": "",
       "video": "TBeXKby2tmM"
     },
     {
       "id": "satellite",
       "title": "Satellite",
       "artist": "Harry Styles",
-      "cover": "",
-      "audio": "",
       "video": "bGZplqeIb3w"
     },
     {
       "id": "slipping-through-my-fingers",
       "title": "Slipping Through My Fingers",
       "artist": "ABBA",
-      "cover": "",
-      "audio": "",
       "video": "hRr7qRb-7k4"
     },
     {
       "id": "black-out-days",
       "title": "Black Out Days",
       "artist": "Phantogram",
-      "cover": "",
-      "audio": "",
       "video": "G3OihW5MPKA"
     },
     {
       "id": "car-s-outside",
       "title": "Car's Outside",
       "artist": "James Arthur",
-      "cover": "",
-      "audio": "",
       "video": "J87GJxGLQQ8"
     },
     {
       "id": "titanium",
       "title": "Titanium",
       "artist": "Sia",
-      "cover": "",
-      "audio": "",
       "video": "JRfuAukYTKg"
     },
     {
       "id": "impossible",
       "title": "Impossible",
       "artist": "James Arthur",
-      "cover": "",
-      "audio": "",
       "video": "Mhj15W23IjA"
     },
     {
       "id": "set-fire-to-the-rain",
       "title": "Set Fire to the Rain",
       "artist": "Adele",
-      "cover": "",
-      "audio": "",
       "video": "Ri7-vnrJD3k"
     },
     {
       "id": "heather",
       "title": "Heather",
       "artist": "Conan Gray",
-      "cover": "",
-      "audio": "",
       "video": "KEyvsJsREhE"
     },
     {
       "id": "mind-over-matter",
       "title": "Mind Over Matter",
       "artist": "Young the Giant",
-      "cover": "",
-      "audio": "",
       "video": "buvWBOZTfdc"
     },
     {
       "id": "watch",
       "title": "Watch",
       "artist": "Billie Eilish",
-      "cover": "",
-      "audio": "",
       "video": "UWAbdiiAOZA"
     },
     {
       "id": "are-you-with-me",
       "title": "Are You With Me",
       "artist": "Nilu",
-      "cover": "",
-      "audio": "",
       "video": "qNc0c7q7Umw"
     },
     {
       "id": "the-grudge",
       "title": "The Grudge",
       "artist": "Olivia Rodrigo",
-      "cover": "",
-      "audio": "",
       "video": "pEi1ZWy5-QE"
     },
     {
       "id": "messier",
       "title": "Messier",
       "artist": "Tate McRae",
-      "cover": "",
-      "audio": "",
       "video": "v6Ht_b8Pkhg"
     }
   ]

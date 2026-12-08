@@ -22,9 +22,6 @@
   <symbol id="i-shuffle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M3.5 7.5h3.2l9.4 9h4.4M17.6 13.6l3 3-3 3M3.5 16.5h3.2l2.3-2.2M17.6 4.4l3 3-3 3M20.5 7.5h-3.1l-1.6 1.5"/></symbol>
   <symbol id="i-repeat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M16.8 3.2l3.2 3.1-3.2 3.1M20 6.3H8.2A4.2 4.2 0 0 0 4 10.5v.9M7.2 20.8L4 17.7l3.2-3.1M4 17.6h11.8a4.2 4.2 0 0 0 4.2-4.2v-.9"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" cx="11" cy="11" r="6.2"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M15.6 15.6L20.5 20.5"/></symbol>
-  <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 3.8v9.4M12 13.2l3.6-3.6M12 13.2L8.4 9.6M4.6 16.4v2.4a1.4 1.4 0 0 0 1.4 1.4h12a1.4 1.4 0 0 0 1.4-1.4v-2.4"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4.8 12.8l4.6 4.6L19.4 6.8"/></symbol>
-  <symbol id="i-dots" viewBox="0 0 24 24"><circle fill="currentColor" cx="6" cy="12" r="1.7"/><circle fill="currentColor" cx="12" cy="12" r="1.7"/><circle fill="currentColor" cx="18" cy="12" r="1.7"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 5.2v13.6M5.2 12h13.6"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M6.2 6.2l11.6 11.6M17.8 6.2L6.2 17.8"/></symbol>
   <symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5.8 9.2L12 15.4l6.2-6.2"/></symbol>
@@ -34,6 +31,7 @@
   <symbol id="i-list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4.4 6.6h15.2M4.4 12h15.2M4.4 17.4h9.6"/></symbol>
   <symbol id="i-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M13.6 4.6H6.4a1.8 1.8 0 0 0-1.8 1.8v11.2a1.8 1.8 0 0 0 1.8 1.8h11.2a1.8 1.8 0 0 0 1.8-1.8v-7.2M14.6 3.6h5.8v5.8M20.4 3.6l-8 8"/></symbol>
   <symbol id="i-install" viewBox="0 0 24 24"><rect fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" x="6.2" y="2.8" width="11.6" height="18.4" rx="2.6"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 7.4v6.2M12 13.6l2.6-2.6M12 13.6L9.4 11M10 18.6h4"/></symbol>
+  <symbol id="i-import" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 15.4V4.2M12 4.2L7.6 8.6M12 4.2l4.4 4.4M4.6 14.6v3.6a1.8 1.8 0 0 0 1.8 1.8h11.2a1.8 1.8 0 0 0 1.8-1.8v-3.6"/></symbol>
 </svg>
 
 <div class="app">
@@ -61,24 +59,31 @@
 
   <nav class="tabs" aria-label="أقسام">
     <button class="tab is-on" type="button" data-view="library">المكتبة</button>
+    <button class="tab" type="button" data-view="youtube">يوتيوب</button>
     <button class="tab" type="button" data-view="playlists">قوائمي</button>
-    <button class="tab" type="button" data-view="offline">بدون نت</button>
   </nav>
 
   <main id="main">
 
     <section class="view" id="view-library" aria-label="المكتبة">
+      <button class="wide-btn" type="button" id="importBtn">
+        <svg class="ic"><use href="#i-import"/></svg><span>استورد أغاني من الموبايل</span>
+      </button>
+      <input type="file" id="importInput" accept="audio/*,.mp3,.m4a,.aac,.ogg,.opus,.wav,.flac" multiple hidden />
       <ul class="tracks" id="trackList"></ul>
-      <p class="empty" id="emptyLibrary" hidden>مفيش أغاني هنا.</p>
+      <p class="empty" id="emptyLibrary" hidden>مكتبتك فاضية. دوس «استورد أغاني من الموبايل» واختار ملفاتك.</p>
       <div class="foot">
-        <a class="foot-link" id="ytLink" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" hidden>
-          <svg class="ic"><use href="#i-out"/></svg><span id="ytLinkText">ابحث على يوتيوب</span>
-        </a>
         <button class="foot-btn" id="installBtn" type="button" hidden>
           <svg class="ic"><use href="#i-install"/></svg><span>ثبّت التطبيق على الموبايل</span>
         </button>
-        <p class="foot-note" id="footNote">الملفات اللي هنا ملفاته هو بس.</p>
+        <p class="foot-note" id="footNote">أغانيك محفوظة على جهازك إنت بس.</p>
       </div>
+    </section>
+
+    <section class="view" id="view-youtube" aria-label="يوتيوب" hidden>
+      <p class="view-note">أغاني مش عندك ملفها. بتشتغل من مشغّل يوتيوب جوه التطبيق، ومش جزء من مكتبتك.</p>
+      <ul class="tracks" id="videoList"></ul>
+      <p class="empty" id="emptyVideos" hidden>مفيش حاجة هنا.</p>
     </section>
 
     <section class="view" id="view-playlists" aria-label="قوائم التشغيل" hidden>
@@ -114,20 +119,6 @@
       <p class="empty" id="plEmpty" hidden>القائمة فاضية. ضمّ أغاني من المكتبة.</p>
     </section>
 
-
-    <section class="view" id="view-offline" aria-label="بدون نت" hidden>
-      <div class="stat">
-        <p class="stat-big" id="offCount">٠ أغنية محمّلة</p>
-        <p class="stat-sub" id="offSize"></p>
-      </div>
-      <ul class="tracks" id="offTracks"></ul>
-      <p class="empty" id="offEmpty" hidden>مفيش حاجة متحمّلة. دوس على سهم التحميل جنب أي أغنية.</p>
-      <button class="wide-btn ghost danger" type="button" id="clearDownloads" hidden>
-        <svg class="ic"><use href="#i-trash"/></svg><span>امسح كل التحميلات</span>
-      </button>
-      <p class="foot-note">التحميل بيحفظ الأغنية على الجهاز، فتشتغل عادي من غير نت.</p>
-    </section>
-
   </main>
 
   <div class="mini" id="mini" hidden>
@@ -155,7 +146,7 @@
       <button class="icon-btn" type="button" id="playerClose" aria-label="أغلق">
         <svg class="ic"><use href="#i-chevron"/></svg>
       </button>
-      <span class="sheet-label">قيد التشغيل</span>
+      <span class="sheet-label" id="sheetLabel">قيد التشغيل</span>
       <button class="icon-btn" type="button" id="playerMenu" aria-label="خيارات الأغنية">
         <svg class="ic"><use href="#i-dots"/></svg>
       </button>
@@ -199,11 +190,11 @@
     </div>
 
     <div class="sheet-actions">
-      <button class="pill" type="button" id="btnDownload">
-        <svg class="ic"><use href="#i-download"/></svg><span>تحميل</span>
-      </button>
       <button class="pill" type="button" id="btnAddPl">
         <svg class="ic"><use href="#i-list"/></svg><span>ضمّ لقائمة</span>
+      </button>
+      <button class="pill" type="button" id="btnEdit">
+        <svg class="ic"><use href="#i-close"/></svg><span>عدّل الاسم</span>
       </button>
     </div>
   </div>
@@ -218,6 +209,30 @@
     <p class="modal-err" id="passErr" hidden>كلمة السر غلط. جرّب تاني.</p>
     <div class="modal-btns">
       <button class="wide-btn solid" type="button" id="passGo">افتح</button>
+      <button class="wide-btn ghost" type="button" data-close>إلغاء</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="importModal" hidden>
+  <div class="modal-card wide" role="dialog" aria-modal="true" aria-labelledby="importTitle">
+    <h2 id="importTitle">استيراد أغاني</h2>
+    <p class="modal-sub" id="importSub">الاسم والفرقة اتقروا من الملف. عدّل أي حاجة غلط وبعدين احفظ.</p>
+    <ul class="import-list" id="importList"></ul>
+    <div class="modal-btns">
+      <button class="wide-btn solid" type="button" id="importSave">احفظ الكل</button>
+      <button class="wide-btn ghost" type="button" data-close>إلغاء</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="editModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="editTitle">
+    <h2 id="editTitle">عدّل الأغنية</h2>
+    <input id="editName" type="text" placeholder="اسم الأغنية" maxlength="80" />
+    <input id="editArtist" type="text" placeholder="الفنان" maxlength="60" />
+    <div class="modal-btns">
+      <button class="wide-btn solid" type="button" id="editSave">احفظ</button>
       <button class="wide-btn ghost" type="button" data-close>إلغاء</button>
     </div>
   </div>
@@ -251,8 +266,8 @@
     <p class="menu-title" id="menuTitle"></p>
     <button class="menu-item" type="button" data-menu="play"><svg class="ic"><use href="#i-play"/></svg><span>شغّل</span></button>
     <button class="menu-item" type="button" data-menu="add"><svg class="ic"><use href="#i-list"/></svg><span>ضمّ لقائمة</span></button>
-    <button class="menu-item" type="button" data-menu="download"><svg class="ic"><use href="#i-download"/></svg><span>تحميل للجهاز</span></button>
-    <button class="menu-item" type="button" data-menu="remove-download"><svg class="ic"><use href="#i-trash"/></svg><span>امسح التحميل</span></button>
+    <button class="menu-item" type="button" data-menu="edit"><svg class="ic"><use href="#i-list"/></svg><span>عدّل الاسم</span></button>
+    <button class="menu-item" type="button" data-menu="delete"><svg class="ic"><use href="#i-trash"/></svg><span>امسحه من الجهاز</span></button>
     <button class="menu-item" type="button" data-menu="remove-pl"><svg class="ic"><use href="#i-trash"/></svg><span>شيله من القائمة</span></button>
     <button class="menu-item quiet" type="button" data-close><span>إلغاء</span></button>
   </div>
