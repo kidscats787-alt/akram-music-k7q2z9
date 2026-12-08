@@ -1,5 +1,5 @@
 /* أكرم ميوزك — service worker */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL = 'akram-shell-' + VERSION;
 const AUDIO = 'akram-audio-v1';
 const INDEX_URL = new URL('./index.html', self.location.href).href;
