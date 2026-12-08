@@ -143,11 +143,11 @@ async function loadTracks() {
       video: t.video || '',
     });
 
-    // أي مدخل فيه ملف صوت = أغنية بتتشتغل. أي مدخل من غير ملف = لينك يفتح على يوتيوب.
+    // قائمة واحدة: كل مدخل أغنية. اللي ليه ملف بيتشغّل من الملف، واللي ليه فيديو بيتشغّل على يوتيوب.
     const all = rawTracks.map((t, i) => norm(t, i, 't')).concat(rawLinks.map((t, i) => norm(t, i, 'l')));
-    state.tracks = all.filter((t) => !!t.audio);
-    state.links = all.filter((t) => !t.audio);
-    state.byId = new Map(state.tracks.map((t) => [t.id, t]));
+    state.tracks = all;
+    state.links = [];
+    state.byId = new Map(all.map((t) => [t.id, t]));
   } catch (err) {
     console.error(err);
     state.tracks = [];
@@ -206,7 +206,7 @@ async function submitUnlock() {
     showToast('اتفتح — شغّل براحتك');
     const a = state.pending;
     state.pending = null;
-    if (a && a.type === 'play') playNow(a.id, a.queue);
+    if (a && a.type === 'play') playById(a.id, a.queue);
     if (a && a.type === 'download') download(a.id);
     if (a && a.type === 'link') openEmbed(a.item);
   } else {
@@ -238,7 +238,7 @@ function rowHTML(t, opts) {
   const busy = state.downloading.has(t.id);
   const offlineMissing = !navigator.onLine && !dl;
   const cls = ['row', playing ? 'is-playing' : '', offlineMissing ? 'is-offline' : ''].join(' ').trim();
-  const sub = [t.artist, t.duration ? fmtTime(t.duration) : ''].filter(Boolean).join(' · ');
+  const sub = [t.artist, t.duration ? fmtTime(t.duration) : '', (!t.audio && t.video) ? 'يوتيوب' : ''].filter(Boolean).join(' · ');
   return '<li class="' + cls + '" data-id="' + esc(t.id) + '">' +
     '<button class="row-main" type="button" data-act="play" data-id="' + esc(t.id) + '">' +
       artHTML(t) +
@@ -248,7 +248,7 @@ function rowHTML(t, opts) {
       '</span>' +
     '</button>' +
     '<span class="row-actions">' +
-      (o.hideDownload ? '' :
+      (o.hideDownload || !t.audio ? '' :
         '<button class="icon-btn' + (dl ? ' is-dl' : '') + '" type="button" data-act="download" data-id="' +
         esc(t.id) + '" aria-label="' + (dl ? 'امسح التحميل' : 'تحميل') + '">' +
         icon(dl ? 'i-check' : 'i-download') + '</button>') +
@@ -260,7 +260,6 @@ function rowHTML(t, opts) {
 
 function render() {
   if (state.view === 'library') renderLibrary();
-  else if (state.view === 'links') renderLinks();
   else if (state.view === 'playlists') renderPlaylists();
   else if (state.view === 'playlist') renderPlaylistView();
   else if (state.view === 'offline') renderOffline();
@@ -285,8 +284,8 @@ function renderLibrary() {
     yt.hidden = true;
   }
   $('#footNote').textContent = state.tracks.length
-    ? ar(state.tracks.length) + ' أغنية في المكتبة · ملفاتك إنت بس'
-    : 'الملفات اللي هنا ملفاته هو بس.';
+    ? ar(state.tracks.length) + ' أغنية في المكتبة'
+    : 'مفيش أغاني هنا لسه.';
 }
 
 function renderPlaylists() {
@@ -463,6 +462,7 @@ function playById(id, queueIds) {
   const t = state.byId.get(id);
   if (!t) return;
   if (!state.unlocked) { requireUnlock({ type: 'play', id: id, queue: queueIds }); return; }
+  if (!t.audio && t.video) { openEmbed(t); return; }
   playNow(id, queueIds);
 }
 
@@ -707,6 +707,7 @@ function openEmbed(l) {
   $('#btnAddPl').hidden = true;
   $('#embedWrap').hidden = false;
   $('#embed').src = embedUrl(l);
+  state.embedItem = l;
   $('#pTitle').textContent = l.title;
   $('#pArtist').textContent = (l.artist ? l.artist + ' · ' : '') + 'من يوتيوب';
   $('#embedOut').href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(l.video);

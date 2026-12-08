@@ -1,5 +1,5 @@
 /* أكرم ميوزك — service worker */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = 'akram-shell-' + VERSION;
 const AUDIO = 'akram-audio-v1';
 const INDEX_URL = new URL('./index.html', self.location.href).href;
@@ -14,7 +14,6 @@ const SHELL_FILES = [
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
   './assets/icons/icon-maskable-512.png',
-  './assets/covers/sample-01.svg',
 ];
 
 self.addEventListener('install', (event) => {
