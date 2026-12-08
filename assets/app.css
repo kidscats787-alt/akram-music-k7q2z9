@@ -463,3 +463,10 @@ body::after{
 .import-row .import-artist{font-size:13px;color:var(--ink-2)}
 .import-sub{margin:4px 0 0;font-size:11.5px;color:var(--muted)}
 .pick-empty{padding:14px;font-size:13px;color:var(--muted)}
+
+/* غلاف كبير في المشغّل */
+.big-art .art{
+  width:min(68vw,270px);height:min(68vw,270px);border-radius:22px;
+}
+.big-art .art-fallback{font-size:min(16vw,72px)}
+.times{font-variant-numeric:tabular-nums}
