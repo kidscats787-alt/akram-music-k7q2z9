@@ -707,7 +707,7 @@ function openEmbed(l) {
   $('#embed').src = embedUrl(l);
   $('#pTitle').textContent = l.title;
   $('#pArtist').textContent = (l.artist ? l.artist + ' · ' : '') + 'من يوتيوب';
-  $('#embedOut').href = ytUrl(l);
+  $('#embedOut').href = 'https://www.youtube.com/watch?v=' + encodeURIComponent(l.video);
   openPlayer();
 }
 
