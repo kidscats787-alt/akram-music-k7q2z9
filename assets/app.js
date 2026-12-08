@@ -208,6 +208,7 @@ async function submitUnlock() {
     state.pending = null;
     if (a && a.type === 'play') playNow(a.id, a.queue);
     if (a && a.type === 'download') download(a.id);
+    if (a && a.type === 'link') openEmbed(a.item);
   } else {
     $('#passErr').hidden = false;
     $('#passInput').value = '';
@@ -692,6 +693,7 @@ function embedUrl(l) {
 }
 
 function openEmbed(l) {
+  if (!state.unlocked) { requireUnlock({ type: 'link', item: l }); return; }
   if (!l.video) {
     window.open(ytUrl(l), '_blank', 'noopener');
     return;
