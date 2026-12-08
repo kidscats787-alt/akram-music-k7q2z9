@@ -47,7 +47,8 @@ function fmtTime(sec) {
   const s = Math.max(0, Math.floor(Number(sec) || 0));
   const m = Math.floor(s / 60);
   const r = s % 60;
-  return ar(m) + ':' + ar(String(r).padStart(2, '0'));
+  // عزل الاتجاه عشان ٠:١٢ تطلع صح جوه نص عربي
+  return '\u2066' + ar(m) + ':' + ar(String(r).padStart(2, '0')) + '\u2069';
 }
 function fmtSize(bytes) {
   const b = Number(bytes) || 0;
